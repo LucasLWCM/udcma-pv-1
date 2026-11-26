@@ -2087,6 +2087,7 @@
       align-items: center;
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
     }
+
     .bf-topbar-inner {
       max-width: 1100px;
       width: 100%;
@@ -2096,6 +2097,7 @@
       align-items: center;
       justify-content: space-between;
     }
+
     .bf-topbar-title {
       font-family: 'Barlow Condensed', sans-serif;
       font-weight: 700;
@@ -2105,11 +2107,13 @@
       text-transform: uppercase;
       line-height: 1;
     }
+
     .bf-topbar-timer-wrap {
       display: flex;
       align-items: center;
       gap: 8px;
     }
+
     .bf-topbar-label {
       font-family: var(--font-body);
       font-size: 12px;
@@ -2117,6 +2121,7 @@
       color: var(--bf-black);
       line-height: 1;
     }
+
     .bf-topbar-countdown {
       background: var(--bf-black);
       color: var(--bf-yellow);
@@ -2147,6 +2152,7 @@
       text-transform: uppercase;
       text-align: center;
     }
+
     .bf-marquee-wrap {
       background: var(--bf-yellow);
       color: var(--bf-black);
@@ -2163,28 +2169,39 @@
       border-bottom-left-radius: 11px;
       border-bottom-right-radius: 11px;
     }
+
     @media (max-width: 768px) {
       .bf-marquee-wrap {
         margin: 16px -20px -32px;
       }
+
       .bf-topbar-title {
         font-size: 16px;
       }
+
       .bf-topbar-countdown {
         font-size: 14px;
         min-width: 68px;
       }
     }
+
     .bf-marquee-track {
       display: inline-flex;
       white-space: nowrap;
       animation: bfMarquee 14s linear infinite;
       will-change: transform;
     }
+
     @keyframes bfMarquee {
-      0% { transform: translateX(0); }
-      100% { transform: translateX(-50%); }
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(-50%);
+      }
     }
+
     @media (prefers-reduced-motion: reduce) {
       .bf-marquee-track {
         animation: none;
@@ -2206,6 +2223,7 @@
       text-transform: uppercase;
       text-align: center;
     }
+
     .bf-strike-line {
       font-family: var(--font-body);
       font-size: 16px;
@@ -2215,10 +2233,12 @@
       line-height: 1.3;
       text-align: center;
     }
+
     .bf-strike-line s {
       text-decoration: line-through;
       font-weight: 800;
     }
+
     .bf-price-val {
       font-family: 'Barlow', sans-serif;
       font-size: 64px;
@@ -2229,11 +2249,13 @@
       letter-spacing: -2px;
       text-align: center;
     }
+
     @media (max-width: 480px) {
       .bf-price-val {
         font-size: clamp(52px, 14vw, 64px);
       }
     }
+
     .bf-savings-pill {
       display: inline-block;
       background: #e6f4ea;
@@ -2247,6 +2269,7 @@
       line-height: 1.2;
       text-align: center;
     }
+
     .bf-compare-boxes {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -2254,6 +2277,7 @@
       margin: 0 auto 22px;
       max-width: 360px;
     }
+
     .bf-compare-box {
       display: flex;
       flex-direction: column;
@@ -2263,16 +2287,19 @@
       border-radius: 8px;
       min-height: 68px;
     }
+
     .bf-box-now {
       background: var(--bf-yellow);
       color: var(--bf-black);
       border: 1px solid rgba(0, 0, 0, 0.08);
     }
+
     .bf-box-after {
       background: #eeeeee;
       color: #555555;
       border: 1px solid rgba(0, 0, 0, 0.04);
     }
+
     .bf-compare-label {
       font-family: var(--font-body);
       font-size: 12px;
@@ -2282,6 +2309,7 @@
       text-transform: uppercase;
       letter-spacing: 0.5px;
     }
+
     .bf-compare-price {
       font-family: 'Barlow', sans-serif;
       font-size: 20px;
@@ -2406,14 +2434,45 @@
     }
 
     @keyframes ctaGlowCycle {
-      0%   { opacity: 0; transform: scale(1); }
-      5%   { opacity: 0.7; transform: scale(1.05); }
-      10%  { opacity: 0; transform: scale(1.1); }
-      15%  { opacity: 0.7; transform: scale(1.05); }
-      20%  { opacity: 0; transform: scale(1.1); }
-      25%  { opacity: 0.7; transform: scale(1.05); }
-      30%  { opacity: 0; transform: scale(1.12); }
-      100% { opacity: 0; transform: scale(1); }
+      0% {
+        opacity: 0;
+        transform: scale(1);
+      }
+
+      5% {
+        opacity: 0.7;
+        transform: scale(1.05);
+      }
+
+      10% {
+        opacity: 0;
+        transform: scale(1.1);
+      }
+
+      15% {
+        opacity: 0.7;
+        transform: scale(1.05);
+      }
+
+      20% {
+        opacity: 0;
+        transform: scale(1.1);
+      }
+
+      25% {
+        opacity: 0.7;
+        transform: scale(1.05);
+      }
+
+      30% {
+        opacity: 0;
+        transform: scale(1.12);
+      }
+
+      100% {
+        opacity: 0;
+        transform: scale(1);
+      }
     }
 
     .floating-cta-active .sales-toast {
@@ -2425,10 +2484,12 @@
         transition: opacity 0.15s ease !important;
         transform: translate(-50%, 0) !important;
       }
+
       .floating-cta-wrap:not(.is-visible) {
         opacity: 0 !important;
         visibility: hidden !important;
       }
+
       .floating-cta-glow {
         animation: none !important;
       }
@@ -2866,13 +2927,15 @@
             <div
               style="font-family:var(--font-body);font-size:22px;font-weight:800;color:var(--accent-red);background:rgba(232,69,63,0.15);padding:6px 12px;border-radius:6px;letter-spacing:1px;line-height:1;min-width:110px;text-align:center;font-variant-numeric:tabular-nums;"
               id="countdown-timer">24:00:00</div>
-            <span style="font-size:13px;color:var(--accent-red);font-weight:700;text-align:center;max-width:280px;line-height:1.3;">Quando o cronômetro zerar, a oferta de Black Friday acaba e o valor volta para R$97,00</span>
+            <span
+              style="font-size:13px;color:var(--accent-red);font-weight:700;text-align:center;max-width:280px;line-height:1.3;">Quando
+              o cronômetro zerar, a oferta de Black Friday acaba e o valor volta para R$97,00</span>
           </div>
           <!-- End Timer Block -->
 
           <p class="callout">Hoje você garante tudo isso por apenas:</p>
 
-          <p class="bf-strike-line">Tudo isso vale <s>R$308,90</s></p>
+          <p class="bf-strike-line">Tudo isso vale <s>R$405,00</s></p>
           <p class="bf-strike-line">Preço normal <s>R$97,00</s></p>
           <div class="bf-price-val">R$29,90</div>
 
@@ -2889,12 +2952,11 @@
             </div>
           </div>
 
-          <a href="https://pay.hotmart.com/X108154869T?off=953h3rmf&src=p15" class="btn-cta"
-            id="pricingCtaBtn" data-cta="pricing"
-            style="width:100%;display:block;">
+          <a href="https://pay.hotmart.com/X102644864Q?off=kqk7l8cd&src=p15" class="btn-cta" id="pricingCtaBtn"
+            data-cta="pricing" style="width:100%;display:block;">
             Quero o preço de Black Friday
           </a>
-          <a href="https://pay.hotmart.com/X108154869T?off=953h3rmf&src=p15" class="cta-sub">Acesso
+          <a href="https://pay.hotmart.com/X102644864Q?off=kqk7l8cd&src=p15" class="cta-sub">Acesso
             VITALÍCIO · 7 dias de garantia</a>
 
           <!-- Selos de segurança -->
@@ -2912,32 +2974,32 @@
     <div class="container">
       <h2 class="bonus-title">Depoimentos retirados da plataforma da série</h2>
       <div class="testimonials-grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;">
-        <img src="../img/testimonials/Hotmart/cristiane.webp" alt="Depoimento Hotmart - Cristiane"
-          width="352" height="230" loading="lazy" decoding="async" fetchpriority="low"
+        <img src="../img/testimonials/Hotmart/cristiane.webp" alt="Depoimento Hotmart - Cristiane" width="352"
+          height="230" loading="lazy" decoding="async" fetchpriority="low"
           style="width:100%;border-radius:10px;border:1px solid rgba(199,158,59,0.2);">
-        <img src="../img/testimonials/Hotmart/carlos.webp" alt="Depoimento Hotmart - Carlos"
-          width="346" height="182" loading="lazy" decoding="async" fetchpriority="low"
+        <img src="../img/testimonials/Hotmart/carlos.webp" alt="Depoimento Hotmart - Carlos" width="346" height="182"
+          loading="lazy" decoding="async" fetchpriority="low"
           style="width:100%;border-radius:10px;border:1px solid rgba(199,158,59,0.2);">
-        <img src="../img/testimonials/Hotmart/tania.webp" alt="Depoimento Hotmart - Tânia"
-          width="359" height="254" loading="lazy" decoding="async" fetchpriority="low"
+        <img src="../img/testimonials/Hotmart/tania.webp" alt="Depoimento Hotmart - Tânia" width="359" height="254"
+          loading="lazy" decoding="async" fetchpriority="low"
           style="width:100%;border-radius:10px;border:1px solid rgba(199,158,59,0.2);">
-        <img src="../img/testimonials/Hotmart/chalice.webp" alt="Depoimento Hotmart - Chalice"
-          width="341" height="223" loading="lazy" decoding="async" fetchpriority="low"
+        <img src="../img/testimonials/Hotmart/chalice.webp" alt="Depoimento Hotmart - Chalice" width="341" height="223"
+          loading="lazy" decoding="async" fetchpriority="low"
           style="width:100%;border-radius:10px;border:1px solid rgba(199,158,59,0.2);">
-        <img src="../img/testimonials/Hotmart/fabio.webp" alt="Depoimento Hotmart - Fabio"
-          width="342" height="126" loading="lazy" decoding="async" fetchpriority="low"
+        <img src="../img/testimonials/Hotmart/fabio.webp" alt="Depoimento Hotmart - Fabio" width="342" height="126"
+          loading="lazy" decoding="async" fetchpriority="low"
           style="width:100%;border-radius:10px;border:1px solid rgba(199,158,59,0.2);">
-        <img src="../img/testimonials/Hotmart/jose.webp" alt="Depoimento Hotmart - José"
-          width="346" height="157" loading="lazy" decoding="async" fetchpriority="low"
+        <img src="../img/testimonials/Hotmart/jose.webp" alt="Depoimento Hotmart - José" width="346" height="157"
+          loading="lazy" decoding="async" fetchpriority="low"
           style="width:100%;border-radius:10px;border:1px solid rgba(199,158,59,0.2);">
-        <img src="../img/testimonials/Hotmart/onivaldo.webp" alt="Depoimento Hotmart - Onivaldo"
-          width="339" height="202" loading="lazy" decoding="async" fetchpriority="low"
+        <img src="../img/testimonials/Hotmart/onivaldo.webp" alt="Depoimento Hotmart - Onivaldo" width="339"
+          height="202" loading="lazy" decoding="async" fetchpriority="low"
           style="width:100%;border-radius:10px;border:1px solid rgba(199,158,59,0.2);">
-        <img src="../img/testimonials/Hotmart/mivaldo.webp" alt="Depoimento Hotmart - Mivaldo"
-          width="347" height="126" loading="lazy" decoding="async" fetchpriority="low"
+        <img src="../img/testimonials/Hotmart/mivaldo.webp" alt="Depoimento Hotmart - Mivaldo" width="347" height="126"
+          loading="lazy" decoding="async" fetchpriority="low"
           style="width:100%;border-radius:10px;border:1px solid rgba(199,158,59,0.2);">
-        <img src="../img/testimonials/Hotmart/josimar.webp" alt="Depoimento Hotmart - Josimar"
-          width="341" height="158" loading="lazy" decoding="async" fetchpriority="low"
+        <img src="../img/testimonials/Hotmart/josimar.webp" alt="Depoimento Hotmart - Josimar" width="341" height="158"
+          loading="lazy" decoding="async" fetchpriority="low"
           style="width:100%;border-radius:10px;border:1px solid rgba(199,158,59,0.2);">
       </div>
     </div>
@@ -3045,10 +3107,10 @@
         <!-- Linha fina separadora depois dos números -->
         <hr class="guarantee-divider" aria-hidden="true">
 
-        <a href="https://pay.hotmart.com/X108154869T?off=953h3rmf&src=p15" class="btn-cta" data-cta="guarantee">
+        <a href="https://pay.hotmart.com/X102644864Q?off=kqk7l8cd&src=p15" class="btn-cta" data-cta="guarantee">
           Quero aproveitar a garantia!
         </a>
-        <a href="https://pay.hotmart.com/X108154869T?off=953h3rmf&src=p15" class="cta-sub" data-cta="guarantee-sub">
+        <a href="https://pay.hotmart.com/X102644864Q?off=kqk7l8cd&src=p15" class="cta-sub" data-cta="guarantee-sub">
           Acesso IMEDIATO e VITALÍCIO
         </a>
       </div>
@@ -3213,7 +3275,7 @@
       </div>
 
       <div class="btn-cta-wrap" style="margin-top:48px;">
-        <a href="https://pay.hotmart.com/X108154869T?off=953h3rmf&src=p15" class="btn-cta" data-cta="faq">
+        <a href="https://pay.hotmart.com/X102644864Q?off=kqk7l8cd&src=p15" class="btn-cta" data-cta="faq">
           Quero acesso imediato e vitalício
         </a>
       </div>
@@ -3556,10 +3618,8 @@
   </script>
   <!-- Botão Flutuante de Compra Black Friday (P15) -->
   <aside id="floatingCtaWrap" class="floating-cta-wrap" aria-hidden="true">
-    <a href="https://pay.hotmart.com/X108154869T?off=953h3rmf&src=p15"
-       id="floatingCtaBtn"
-       class="floating-cta-card"
-       data-cta="floating">
+    <a href="https://pay.hotmart.com/X102644864Q?off=kqk7l8cd&src=p15" id="floatingCtaBtn" class="floating-cta-card"
+      data-cta="floating">
       <div class="floating-cta-timer-row">
         <span class="floating-timer-label">Oferta termina em</span>
         <span class="floating-timer-clock" id="floating-cta-timer">24:00:00</span>
