@@ -6,9 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Série Um Dia Com Marco Aurélio — Rafa Barbosa</title>
 
-  <link rel="preload" as="image" href="../img/hero/Mockup3.webp" fetchpriority="high">
-  <link rel="preload" as="image" href="../img/hero/capadesktop-1.webp" media="(min-width: 769px)" fetchpriority="high">
-  <link rel="preload" as="image" href="../img/hero/Capa-Mob_1_11zon.webp" media="(max-width: 768px)"
+  <link rel="preload" as="image" href="img/hero/Mockup3.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="img/hero/capadesktop-1.webp" media="(min-width: 769px)" fetchpriority="high">
+  <link rel="preload" as="image" href="img/hero/Capa-Mob_1_11zon.webp" media="(max-width: 768px)"
     fetchpriority="high">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,17 +28,17 @@
           hide_element_style = 'opacity:0 !important;filter:alpha(opacity=0) !important;background:none !important',
           f = 0;
         /* DO NOT EDIT BELOW THIS LINE */
-        if (f = !1, v = d.querySelector('#vwoCode'), cc = {}, -1 < d.URL.indexOf('__vwo_disable__') || w._vwo_code) return; try { var e = JSON.parse(localStorage.getItem('_vwo_' + account_id + '_config')); cc = e && 'object' == typeof e ? e : {} } catch (e) { } function r(t) { try { return decodeURIComponent(t) } catch (e) { return t } } var s = function () { var e = { combination: [], combinationChoose: [], split: [], exclude: [], uuid: null, consent: null, optOut: null }, t = d.cookie || ''; if (!t) return e; for (var n, i, o = /(?:^|;s*)(?:(_vis_opt_exp_(d+)_combi=([^;]*))|(_vis_opt_exp_(d+)_combi_choose=([^;]*))|(_vis_opt_exp_(d+)_split=([^:;]*))|(_vis_opt_exp_(d+)_exclude=[^;]*)|(_vis_opt_out=([^;]*))|(_vwo_global_opt_out=[^;]*)|(_vwo_uuid=([^;]*))|(_vwo_consent=([^;]*)))/g; null !== (n = o.exec(t));)try { n[1] ? e.combination.push({ id: n[2], value: r(n[3]) }) : n[4] ? e.combinationChoose.push({ id: n[5], value: r(n[6]) }) : n[7] ? e.split.push({ id: n[8], value: r(n[9]) }) : n[10] ? e.exclude.push({ id: n[11] }) : n[12] ? e.optOut = r(n[13]) : n[14] ? e.optOut = !0 : n[15] ? e.uuid = r(n[16]) : n[17] && (i = r(n[18]), e.consent = i && 3 <= i.length ? i.substring(0, 3) : null) } catch (e) { } return e }(); function i() { var e = function () { if (w.VWO && Array.isArray(w.VWO)) for (var e = 0; e < w.VWO.length; e++) { var t = w.VWO[e]; if (Array.isArray(t) && ('setVisitorId' === t[0] || 'setSessionId' === t[0])) return !0 } return !1 }(), t = 'a=' + account_id + '&u=' + encodeURIComponent(w._vis_opt_url || d.URL) + '&vn=' + version + '&ph=1' + ('undefined' != typeof platform ? '&p=' + platform : '') + '&st=' + w.performance.now(); e || ((n = function () { var e, t = [], n = {}, i = w.VWO && w.VWO.appliedCampaigns || {}; for (e in i) { var o = i[e] && i[e].v; o && (t.push(e + '-' + o + '-1'), n[e] = !0) } if (s && s.combination) for (var r = 0; r < s.combination.length; r++) { var a = s.combination[r]; n[a.id] || t.push(a.id + '-' + a.value) } return t.join('|') }()) && (t += '&c=' + n), (n = function () { var e = [], t = {}; if (s && s.combinationChoose) for (var n = 0; n < s.combinationChoose.length; n++) { var i = s.combinationChoose[n]; e.push(i.id + '-' + i.value), t[i.id] = !0 } if (s && s.split) for (var o = 0; o < s.split.length; o++)t[(i = s.split[o]).id] || e.push(i.id + '-' + i.value); return e.join('|') }()) && (t += '&cc=' + n), (n = function () { var e = {}, t = []; if (w.VWO && Array.isArray(w.VWO)) for (var n = 0; n < w.VWO.length; n++) { var i = w.VWO[n]; if (Array.isArray(i) && 'setVariation' === i[0] && i[1] && Array.isArray(i[1])) for (var o = 0; o < i[1].length; o++) { var r, a = i[1][o]; a && 'object' == typeof a && (r = a.e, a = a.v, r && a && (e[r] = a)) } } for (r in e) t.push(r + '-' + e[r]); return t.join('|') }()) && (t += '&sv=' + n)), s && s.optOut && (t += '&o=' + s.optOut); var n = function () { var e = [], t = {}; if (s && s.exclude) for (var n = 0; n < s.exclude.length; n++) { var i = s.exclude[n]; t[i.id] || (e.push(i.id), t[i.id] = !0) } return e.join('|') }(); return n && (t += '&e=' + n), s && s.uuid && (t += '&id=' + s.uuid), s && s.consent && (t += '&consent=' + s.consent), w.name && -1 < w.name.indexOf('_vis_preview') && (t += '&pM=true'), w.VWO && w.VWO.ed && (t += '&ed=' + w.VWO.ed), t } code = { nonce: v && v.nonce, library_tolerance: function () { return 'undefined' != typeof library_tolerance ? library_tolerance : void 0 }, settings_tolerance: function () { return cc.sT || settings_tolerance }, hide_element_style: function () { return '{' + (cc.hES || hide_element_style) + '}' }, hide_element: function () { return performance.getEntriesByName('first-contentful-paint')[0] ? '' : 'string' == typeof cc.hE ? cc.hE : hide_element }, getVersion: function () { return version }, finish: function (e) { var t; f || (f = !0, (t = d.getElementById('_vis_opt_path_hides')) && t.parentNode.removeChild(t), e && ((new Image).src = 'https://dev.visualwebsiteoptimizer.com/ee.gif?a=' + account_id + e)) }, finished: function () { return f }, addScript: function (e) { var t = d.createElement('script'); t.type = 'text/javascript', e.src ? t.src = e.src : t.text = e.text, v && t.setAttribute('nonce', v.nonce), d.getElementsByTagName('head')[0].appendChild(t) }, load: function (e, t) { t = t || {}; var n = new XMLHttpRequest; n.open('GET', e, !0), n.withCredentials = !t.dSC, n.responseType = t.responseType || 'text', n.onload = function () { if (t.onloadCb) return t.onloadCb(n, e); 200 === n.status ? w._vwo_code.addScript({ text: n.responseText }) : w._vwo_code.finish('&e=loading_failure:' + e) }, n.onerror = function () { if (t.onerrorCb) return t.onerrorCb(e); w._vwo_code.finish('&e=loading_failure:' + e) }, n.send() }, init: function () { var e, t = this.settings_tolerance(); w._vwo_settings_timer = setTimeout(function () { w._vwo_code.finish() }, t), 'body' !== this.hide_element() ? (n = d.createElement('style'), e = (t = this.hide_element()) ? t + this.hide_element_style() : '', t = d.getElementsByTagName('head')[0], n.setAttribute('id', '_vis_opt_path_hides'), v && n.setAttribute('nonce', v.nonce), n.setAttribute('type', 'text/css'), n.styleSheet ? n.styleSheet.cssText = e : n.appendChild(d.createTextNode(e)), t.appendChild(n)) : (n = d.getElementsByTagName('head')[0], (e = d.createElement('div')).style.cssText = 'z-index: 2147483647 !important;position: fixed !important;left: 0 !important;top: 0 !important;width: 100% !important;height: 100% !important;background: white !important;', e.setAttribute('id', '_vis_opt_path_hides'), e.classList.add('_vis_hide_layer'), n.parentNode.insertBefore(e, n.nextSibling)); var n = 'https://dev.visualwebsiteoptimizer.com/j.php?' + i(); -1 !== w.location.search.indexOf('_vwo_xhr') ? this.addScript({ src: n }) : this.load(n + '&x=true', { l: 1 }) } }; w._vwo_code = code; code.init();
+        if (f = !1, v = d.querySelector('#vwoCode'), cc = {}, -1 < d.URL.indexOf('__vwo_disable__') || w._vwo_code || location.hostname === '127.0.0.1' || location.hostname === 'localhost') return; try { var e = JSON.parse(localStorage.getItem('_vwo_' + account_id + '_config')); cc = e && 'object' == typeof e ? e : {} } catch (e) { } function r(t) { try { return decodeURIComponent(t) } catch (e) { return t } } var s = function () { var e = { combination: [], combinationChoose: [], split: [], exclude: [], uuid: null, consent: null, optOut: null }, t = d.cookie || ''; if (!t) return e; for (var n, i, o = /(?:^|;s*)(?:(_vis_opt_exp_(d+)_combi=([^;]*))|(_vis_opt_exp_(d+)_combi_choose=([^;]*))|(_vis_opt_exp_(d+)_split=([^:;]*))|(_vis_opt_exp_(d+)_exclude=[^;]*)|(_vis_opt_out=([^;]*))|(_vwo_global_opt_out=[^;]*)|(_vwo_uuid=([^;]*))|(_vwo_consent=([^;]*)))/g; null !== (n = o.exec(t));)try { n[1] ? e.combination.push({ id: n[2], value: r(n[3]) }) : n[4] ? e.combinationChoose.push({ id: n[5], value: r(n[6]) }) : n[7] ? e.split.push({ id: n[8], value: r(n[9]) }) : n[10] ? e.exclude.push({ id: n[11] }) : n[12] ? e.optOut = r(n[13]) : n[14] ? e.optOut = !0 : n[15] ? e.uuid = r(n[16]) : n[17] && (i = r(n[18]), e.consent = i && 3 <= i.length ? i.substring(0, 3) : null) } catch (e) { } return e }(); function i() { var e = function () { if (w.VWO && Array.isArray(w.VWO)) for (var e = 0; e < w.VWO.length; e++) { var t = w.VWO[e]; if (Array.isArray(t) && ('setVisitorId' === t[0] || 'setSessionId' === t[0])) return !0 } return !1 }(), t = 'a=' + account_id + '&u=' + encodeURIComponent(w._vis_opt_url || d.URL) + '&vn=' + version + '&ph=1' + ('undefined' != typeof platform ? '&p=' + platform : '') + '&st=' + w.performance.now(); e || ((n = function () { var e, t = [], n = {}, i = w.VWO && w.VWO.appliedCampaigns || {}; for (e in i) { var o = i[e] && i[e].v; o && (t.push(e + '-' + o + '-1'), n[e] = !0) } if (s && s.combination) for (var r = 0; r < s.combination.length; r++) { var a = s.combination[r]; n[a.id] || t.push(a.id + '-' + a.value) } return t.join('|') }()) && (t += '&c=' + n), (n = function () { var e = [], t = {}; if (s && s.combinationChoose) for (var n = 0; n < s.combinationChoose.length; n++) { var i = s.combinationChoose[n]; e.push(i.id + '-' + i.value), t[i.id] = !0 } if (s && s.split) for (var o = 0; o < s.split.length; o++)t[(i = s.split[o]).id] || e.push(i.id + '-' + i.value); return e.join('|') }()) && (t += '&cc=' + n), (n = function () { var e = {}, t = []; if (w.VWO && Array.isArray(w.VWO)) for (var n = 0; n < w.VWO.length; n++) { var i = w.VWO[n]; if (Array.isArray(i) && 'setVariation' === i[0] && i[1] && Array.isArray(i[1])) for (var o = 0; o < i[1].length; o++) { var r, a = i[1][o]; a && 'object' == typeof a && (r = a.e, a = a.v, r && a && (e[r] = a)) } } for (r in e) t.push(r + '-' + e[r]); return t.join('|') }()) && (t += '&sv=' + n)), s && s.optOut && (t += '&o=' + s.optOut); var n = function () { var e = [], t = {}; if (s && s.exclude) for (var n = 0; n < s.exclude.length; n++) { var i = s.exclude[n]; t[i.id] || (e.push(i.id), t[i.id] = !0) } return e.join('|') }(); return n && (t += '&e=' + n), s && s.uuid && (t += '&id=' + s.uuid), s && s.consent && (t += '&consent=' + s.consent), w.name && -1 < w.name.indexOf('_vis_preview') && (t += '&pM=true'), w.VWO && w.VWO.ed && (t += '&ed=' + w.VWO.ed), t } code = { nonce: v && v.nonce, library_tolerance: function () { return 'undefined' != typeof library_tolerance ? library_tolerance : void 0 }, settings_tolerance: function () { return cc.sT || settings_tolerance }, hide_element_style: function () { return '{' + (cc.hES || hide_element_style) + '}' }, hide_element: function () { return performance.getEntriesByName('first-contentful-paint')[0] ? '' : 'string' == typeof cc.hE ? cc.hE : hide_element }, getVersion: function () { return version }, finish: function (e) { var t; f || (f = !0, (t = d.getElementById('_vis_opt_path_hides')) && t.parentNode.removeChild(t), e && ((new Image).src = 'https://dev.visualwebsiteoptimizer.com/ee.gif?a=' + account_id + e)) }, finished: function () { return f }, addScript: function (e) { var t = d.createElement('script'); t.type = 'text/javascript', e.src ? t.src = e.src : t.text = e.text, v && t.setAttribute('nonce', v.nonce), d.getElementsByTagName('head')[0].appendChild(t) }, load: function (e, t) { t = t || {}; var n = new XMLHttpRequest; n.open('GET', e, !0), n.withCredentials = !t.dSC, n.responseType = t.responseType || 'text', n.onload = function () { if (t.onloadCb) return t.onloadCb(n, e); 200 === n.status ? w._vwo_code.addScript({ text: n.responseText }) : w._vwo_code.finish('&e=loading_failure:' + e) }, n.onerror = function () { if (t.onerrorCb) return t.onerrorCb(e); w._vwo_code.finish('&e=loading_failure:' + e) }, n.send() }, init: function () { var e, t = this.settings_tolerance(); w._vwo_settings_timer = setTimeout(function () { w._vwo_code.finish() }, t), 'body' !== this.hide_element() ? (n = d.createElement('style'), e = (t = this.hide_element()) ? t + this.hide_element_style() : '', t = d.getElementsByTagName('head')[0], n.setAttribute('id', '_vis_opt_path_hides'), v && n.setAttribute('nonce', v.nonce), n.setAttribute('type', 'text/css'), n.styleSheet ? n.styleSheet.cssText = e : n.appendChild(d.createTextNode(e)), t.appendChild(n)) : (n = d.getElementsByTagName('head')[0], (e = d.createElement('div')).style.cssText = 'z-index: 2147483647 !important;position: fixed !important;left: 0 !important;top: 0 !important;width: 100% !important;height: 100% !important;background: white !important;', e.setAttribute('id', '_vis_opt_path_hides'), e.classList.add('_vis_hide_layer'), n.parentNode.insertBefore(e, n.nextSibling)); var n = 'https://dev.visualwebsiteoptimizer.com/j.php?' + i(); -1 !== w.location.search.indexOf('_vwo_xhr') ? this.addScript({ src: n }) : this.load(n + '&x=true', { l: 1 }) } }; w._vwo_code = code; code.init();
       })(); function d() { var e; t._vwo_code && (e = d.hidingStyle = document.getElementById('_vis_opt_path_hides') || d.hidingStyle, t._vwo_code.finished() || _vwo_code.libExecuted || t.VWO && VWO.dNR || (document.getElementById('_vis_opt_path_hides') || document.getElementsByTagName('head')[0].appendChild(e), requestAnimationFrame(d))) } var t; t = window, d();
   </script>
   <!-- End VWO Async SmartCode -->
 
   <link rel="preload" as="style"
-    href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;700;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,700&family=DM+Sans:wght@400;500;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;700;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,700&family=DM+Sans:wght@400;500;700;800&display=swap"
     onload="this.onload=null;this.rel='stylesheet'">
   <noscript>
     <link rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;700;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,700&family=DM+Sans:wght@400;500;700;800&display=swap">
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;700;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,700&family=DM+Sans:wght@400;500;700;800&display=swap">
   </noscript>
 
   <style>
@@ -682,21 +682,61 @@
     }
 
     /* ── Seção Bônus ── */
+    /* ── BÔNUS / ENTREGÁVEIS (P14) ── */
     #bonus {
       padding: var(--section-padding);
-      background: var(--bg-crimson);
+      background: #170404;
     }
 
     .bonus-title {
       font-family: 'Barlow', sans-serif;
-      font-size: clamp(24px, 3.5vw, 42px);
+      font-size: clamp(24px, 3.5vw, 40px);
       font-weight: 900;
       color: var(--cta-primary);
       text-align: center;
       text-transform: uppercase;
       letter-spacing: 0.02em;
-      line-height: 1.1;
-      margin-bottom: 48px;
+      line-height: 1.15;
+      margin-bottom: 12px;
+    }
+
+    .bonus-subtitle {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 40px;
+      color: #C2BCB0;
+      font-size: 16px;
+      line-height: 1.55;
+    }
+
+    .deliverables-featured {
+      max-width: 600px;
+      margin: 0 auto 36px;
+    }
+
+    .bonus-section-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin: 40px auto 32px;
+      max-width: 600px;
+    }
+
+    .bonus-section-divider .divider-line {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(236, 192, 103, 0.4), transparent);
+    }
+
+    .bonus-section-divider .divider-text {
+      font-family: 'Barlow Condensed', 'Barlow', sans-serif;
+      font-size: 20px;
+      font-weight: 800;
+      color: #ecc067;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      white-space: nowrap;
     }
 
     .bonus-grid {
@@ -708,60 +748,136 @@
     @media (max-width: 600px) {
       .bonus-grid {
         grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .deliverables-featured {
+        margin-bottom: 28px;
+      }
+
+      .bonus-section-divider {
+        margin: 32px auto 24px;
       }
     }
 
-    .bonus-card {
-      background: linear-gradient(145deg, rgba(255, 255, 255, 0.025), rgba(255, 255, 255, 0.005));
-      border: 1px solid rgba(199, 158, 59, 0.18);
-      border-radius: var(--card-radius);
+    .deliverable-card {
+      background: #1f0a0a;
+      border: 1px solid #3a1c1c;
+      border-radius: 12px;
       overflow: hidden;
-      transition: transform 0.25s ease, border-color 0.25s ease;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
     }
 
-    .bonus-card:hover {
+    .deliverable-card:hover {
       transform: translateY(-4px);
-      border-color: rgba(199, 158, 59, 0.35);
+      border-color: rgba(236, 192, 103, 0.4);
     }
 
-    .bonus-card img {
+    .deliverable-card.card-minisserie {
+      border: 1.5px solid #ecc067;
+      box-shadow: 0 0 24px rgba(236, 192, 103, 0.15);
+    }
+
+    .card-media {
+      position: relative;
       width: 100%;
-      aspect-ratio: 16/9;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: #0d0202;
+    }
+
+    .card-media img {
+      width: 100%;
+      height: 100%;
       object-fit: cover;
       display: block;
     }
 
-    .bonus-body {
-      padding: 22px 20px 26px;
+    .card-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(23, 4, 4, 0.98) 0%, rgba(23, 4, 4, 0.7) 45%, rgba(23, 4, 4, 0.2) 65%, transparent 100%);
+      pointer-events: none;
+      z-index: 1;
     }
 
-    .bonus-name {
-      font-family: 'Barlow', sans-serif;
-      font-size: 22px;
-      color: var(--cta-primary);
-      font-weight: 800;
-      margin-bottom: 4px;
-    }
-
-    .bonus-price {
-      font-size: 13px;
-      color: var(--text-secondary);
+    .card-tag {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: rgba(23, 4, 4, 0.85);
+      border: 1px solid #ecc067;
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 11px;
       font-weight: 700;
-      margin-bottom: 10px;
+      text-transform: uppercase;
+      color: #ecc067;
+      letter-spacing: 0.5px;
+      z-index: 2;
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
     }
 
-    .bonus-card p {
+    .card-media-bottom {
+      position: absolute;
+      bottom: 14px;
+      left: 18px;
+      right: 18px;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .card-title {
+      font-family: 'Barlow Condensed', 'Barlow', sans-serif;
+      font-size: 26px;
+      font-weight: 700;
+      color: #ecc067;
+      line-height: 1.15;
+      margin-bottom: 4px;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+      letter-spacing: -0.01em;
+    }
+
+    .card-price-line {
+      font-size: 14px;
+      color: #C2BCB0;
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
+    }
+
+    .card-price-line .strike {
+      text-decoration: line-through;
+      opacity: 0.65;
+    }
+
+    .card-price-line .incluso-tag {
+      color: #ecc067;
+      font-weight: 800;
+      margin-left: 4px;
+    }
+
+    .price-val-featured {
+      color: #ecc067;
+      font-weight: 800;
       font-size: 15px;
-      color: var(--text-secondary);
-      line-height: 1.65;
+      letter-spacing: 0.5px;
     }
 
-    .bonus-card p strong {
-      color: var(--text-main);
+    .card-body {
+      padding: 16px 18px 20px;
+      flex: 1;
+      display: flex;
+      align-items: center;
     }
 
-    .bonus-card p em {
-      font-style: italic;
+    .card-body p {
+      font-family: var(--font-body);
+      font-size: 15px;
+      color: #e6ddd4;
+      line-height: 1.6;
+      margin: 0;
     }
 
     /* ── Imagem decorativa ── */
@@ -1242,10 +1358,39 @@
       font-weight: 400;
     }
 
-    /* ── Garantia ── */
-    #guarantee {
-      padding: var(--section-padding);
-      background: #000000;
+    /* ── TRANSIÇÃO OFERTA (CLARO) PARA GARANTIA (ESCURO) ── */
+    .guarantee-seam-line {
+      position: relative;
+      width: 100%;
+      height: 2px;
+      background: rgba(199, 158, 59, 0.15);
+      overflow: hidden;
+      z-index: 5;
+    }
+
+    .guarantee-seam-line .seam-line-draw {
+      position: absolute;
+      left: 0;
+      top: 0;
+      height: 100%;
+      width: 100%;
+      background: linear-gradient(90deg, transparent 0%, #C79E3B 20%, #F5DE9C 50%, #C79E3B 80%, transparent 100%);
+      box-shadow: 0 0 14px rgba(199, 158, 59, 0.5);
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .guarantee-seam-line.is-drawn .seam-line-draw {
+      transform: scaleX(1);
+    }
+
+    ══════════════════════════════════════════════════════════════════════ DOBRA 10: SEÇÃO GARANTIA ("7 DIAS DE GARANTIA") ═════════════════════════════════════════════════════════════════════════ */ #guarantee {
+      padding: clamp(60px, 8vw, 90px) 16px;
+      background-color: #0E0E0E;
+      background-image: radial-gradient(ellipse 650px 420px at 50% 50%, rgba(235, 192, 104, 0.08) 0%, rgba(180, 120, 30, 0.02) 50%, transparent 75%);
+      position: relative;
+      overflow: hidden;
     }
 
     #guarantee .container {
@@ -1253,91 +1398,423 @@
       justify-content: center;
       align-items: center;
       width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
     }
 
     .guarantee-card {
-      background: #ffffff;
-      border-radius: 24px;
-      padding: 48px 32px;
-      max-width: 460px;
+      background: #FFFFFF;
+      border-radius: 28px;
+      padding: clamp(36px, 5vw, 48px) clamp(20px, 4vw, 36px);
+      max-width: 500px;
       width: 100%;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.08);
       text-align: center;
       margin: 0 auto;
       box-sizing: border-box;
+      position: relative;
+    }
+
+    /* Badge com '7' e Anel fino de 7 marcas (uma por dia) */
+    .guarantee-badge {
+      position: relative;
+      width: 160px;
+      height: 160px;
+      margin: 0 auto 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .guarantee-ring {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    .ring-track {
+      stroke: rgba(133, 86, 5, 0.18);
+      stroke-width: 1.5;
+    }
+
+    .ring-mark {
+      fill: #855605;
+      opacity: 1;
+      transform-origin: center;
     }
 
     .guarantee-card .huge-number {
       font-family: 'Barlow', sans-serif;
-      font-size: clamp(120px, 15vw, 170px);
+      font-size: clamp(96px, 12vw, 115px);
       font-weight: 900;
-      color: var(--cta-primary);
-      line-height: 0.9;
-      margin-bottom: 8px;
+      color: #855605;
+      line-height: 0.95;
       display: block;
+      position: relative;
+      z-index: 1;
+      letter-spacing: -0.02em;
+      user-select: none;
     }
 
     .guarantee-card h2 {
       font-family: 'Barlow', sans-serif;
-      font-size: clamp(24px, 3.5vw, 32px);
+      font-size: clamp(24px, 3.5vw, 30px);
       font-weight: 900;
-      color: var(--cta-primary);
-      margin-bottom: 24px;
-      letter-spacing: 0.02em;
+      color: #855605;
+      margin-bottom: 14px;
+      letter-spacing: 0.03em;
       text-transform: uppercase;
     }
 
     .guarantee-card p {
       font-family: 'Barlow', sans-serif;
-      font-size: clamp(15px, 1.8vw, 17px);
-      color: #000000;
+      font-size: clamp(16px, 2vw, 17px);
+      color: #1C1917;
       font-weight: 500;
       line-height: 1.5;
-      margin: 0 auto 28px;
-      max-width: 400px;
-      text-align: center;
+      margin: 0 auto;
+      max-width: 420px;
     }
 
+    /* Linha fina separadora */
+    .guarantee-divider {
+      border: none;
+      border-top: 1px solid rgba(0, 0, 0, 0.09);
+      margin: 22px 0;
+      width: 100%;
+    }
+
+    /* Estatísticas aprovadas (dois números) */
+    .guarantee-stats {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      align-items: center;
+      justify-content: center;
+    }
+
+    @media (min-width: 520px) {
+      .guarantee-stats {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 16px;
+        align-items: flex-start;
+      }
+    }
+
+    .stat-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    @media (min-width: 520px) {
+      .stat-item {
+        align-items: flex-start;
+      }
+    }
+
+    .stat-line {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 6px;
+      white-space: nowrap;
+    }
+
+    .stat-num {
+      font-family: 'Barlow', sans-serif;
+      font-size: clamp(19px, 2.2vw, 21px);
+      font-weight: 800;
+      color: #855605;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+    }
+
+    .stat-label {
+      font-family: 'Barlow', sans-serif;
+      font-size: clamp(14px, 1.6vw, 15px);
+      font-weight: 600;
+      color: #634003;
+      line-height: 1.2;
+    }
+
+    /* Barra horizontal fina do 0,70% */
+    .refund-bar-track {
+      width: 100%;
+      max-width: 170px;
+      height: 3px;
+      background: rgba(133, 86, 5, 0.16);
+      border-radius: 999px;
+      margin-top: 6px;
+      overflow: hidden;
+    }
+
+    @media (max-width: 519px) {
+      .refund-bar-track {
+        margin-left: auto;
+        margin-right: auto;
+      }
+    }
+
+    .refund-bar-fill {
+      height: 100%;
+      width: 0.70%;
+      min-width: 2px;
+      background: #855605;
+      border-radius: 999px;
+    }
+
+    /* Botão CTA Garantia */
     .guarantee-card .btn-cta {
       display: block;
       width: 100%;
-      background: var(--cta-primary);
-      color: #000000;
+      background: linear-gradient(180deg, #F5D27E 0%, #E2B34B 100%);
+      color: #0E0E0E;
       font-family: 'Barlow', sans-serif;
-      font-size: clamp(16px, 1.8vw, 18px);
+      font-size: clamp(16px, 2vw, 18px);
       font-weight: 800;
-      padding: 16px 24px;
+      padding: 18px 24px;
       border-radius: 999px;
       border: none;
-      box-shadow: 0 4px 15px rgba(235, 192, 104, 0.4);
+      box-shadow: 0 4px 18px rgba(226, 179, 75, 0.42);
       text-decoration: none;
       transition: transform 0.15s ease, box-shadow 0.15s ease;
-      margin-bottom: 24px;
       cursor: pointer;
       box-sizing: border-box;
+      position: relative;
+      overflow: hidden;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
     }
 
     .guarantee-card .btn-cta:hover {
       transform: translateY(-2px);
-      box-shadow: 0 6px 20px rgba(235, 192, 104, 0.6);
+      box-shadow: 0 6px 22px rgba(226, 179, 75, 0.6);
     }
 
     .guarantee-card .btn-cta:active {
-      transform: translateY(0);
+      transform: scale(0.985) translateY(1px);
+      box-shadow: 0 2px 8px rgba(226, 179, 75, 0.35);
     }
 
+    /* Luz de shimmer no botão */
+    .guarantee-card .btn-cta::after {
+      content: '';
+      position: absolute;
+      top: -50%;
+      bottom: -50%;
+      left: 0;
+      width: 60px;
+      background: linear-gradient(90deg,
+          rgba(255, 255, 255, 0) 0%,
+          rgba(255, 255, 255, 0.55) 50%,
+          rgba(255, 255, 255, 0) 100%);
+      transform: skewX(-25deg) translateX(-150px);
+      pointer-events: none;
+    }
+
+    .guarantee-card.btn-shimmer-active .btn-cta::after {
+      animation: btnShimmerSweep 5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    }
+
+    @keyframes btnShimmerSweep {
+      0% {
+        transform: skewX(-25deg) translateX(-150px);
+      }
+
+      18% {
+        transform: skewX(-25deg) translateX(450px);
+      }
+
+      100% {
+        transform: skewX(-25deg) translateX(450px);
+      }
+    }
+
+    /* Link sublinhado abaixo do botão */
     .guarantee-card .cta-sub {
       display: inline-block;
       font-family: 'Barlow', sans-serif;
       font-size: 16px;
       font-weight: 800;
       text-transform: uppercase;
-      color: var(--cta-primary);
+      color: #855605;
       text-decoration: underline;
       font-style: italic;
       letter-spacing: 0.05em;
-      margin-top: 0;
+      margin-top: 18px;
+      transition: color 0.2s ease;
     }
+
+    .guarantee-card .cta-sub:hover {
+      color: #5d3c03;
+    }
+
+    /* ══════════════════════════════════════
+       ANIMAÇÃO RESILIENTE (Progressive Enhancement)
+       Estado padrão = visível e final (no-JS / reduced motion)
+       Se JS ativo e motion permitido = adiciona classe .p12-guarantee-anim
+    ══════════════════════════════════════ */
+    .p12-guarantee-anim .huge-number {
+      opacity: 0;
+      transform: scale(0.92);
+      transition: opacity 0.45s ease 0.1s, transform 0.45s cubic-bezier(0.16, 1, 0.3, 1) 0.1s;
+    }
+
+    .p12-guarantee-anim .ring-mark {
+      opacity: 0.18;
+      transition: opacity 0.35s ease, fill 0.35s ease;
+    }
+
+    .p12-guarantee-anim .guarantee-card h2,
+    .p12-guarantee-anim .guarantee-card p {
+      opacity: 0;
+      transform: translateY(12px);
+      transition: opacity 0.5s ease, transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .p12-guarantee-anim .guarantee-card h2 {
+      transition-delay: 0.65s;
+    }
+
+    .p12-guarantee-anim .guarantee-card p {
+      transition-delay: 0.75s;
+    }
+
+    .p12-guarantee-anim .guarantee-divider {
+      opacity: 0;
+      transition: opacity 0.4s ease 0.85s;
+    }
+
+    .p12-guarantee-anim .stat-students {
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 0.5s ease 0.95s, transform 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0.95s;
+    }
+
+    .p12-guarantee-anim .stat-refund {
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 0.5s ease 1.15s, transform 0.5s cubic-bezier(0.16, 1, 0.3, 1) 1.15s;
+    }
+
+    .p12-guarantee-anim .refund-bar-fill {
+      width: 0;
+      min-width: 0;
+      transition: width 0.75s cubic-bezier(0.16, 1, 0.3, 1) 1.35s;
+    }
+
+    .p12-guarantee-anim .btn-cta {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.5s ease 1.55s, transform 0.5s cubic-bezier(0.16, 1, 0.3, 1) 1.55s, box-shadow 0.15s ease;
+    }
+
+    .p12-guarantee-anim .cta-sub {
+      opacity: 0;
+      transition: opacity 0.5s ease 1.75s, color 0.2s ease;
+    }
+
+    /* ESTADO REVELADO (is-revealed) */
+    .p12-guarantee-anim.is-revealed .huge-number {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .p12-guarantee-anim.is-revealed .ring-mark {
+      opacity: 1;
+    }
+
+    .p12-guarantee-anim.is-revealed .ring-mark.mark-1 {
+      transition-delay: 0.20s;
+    }
+
+    .p12-guarantee-anim.is-revealed .ring-mark.mark-2 {
+      transition-delay: 0.27s;
+    }
+
+    .p12-guarantee-anim.is-revealed .ring-mark.mark-3 {
+      transition-delay: 0.34s;
+    }
+
+    .p12-guarantee-anim.is-revealed .ring-mark.mark-4 {
+      transition-delay: 0.41s;
+    }
+
+    .p12-guarantee-anim.is-revealed .ring-mark.mark-5 {
+      transition-delay: 0.48s;
+    }
+
+    .p12-guarantee-anim.is-revealed .ring-mark.mark-6 {
+      transition-delay: 0.55s;
+    }
+
+    .p12-guarantee-anim.is-revealed .ring-mark.mark-7 {
+      transition-delay: 0.62s;
+    }
+
+    .p12-guarantee-anim.is-revealed .guarantee-card h2,
+    .p12-guarantee-anim.is-revealed .guarantee-card p {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .p12-guarantee-anim.is-revealed .guarantee-divider {
+      opacity: 1;
+    }
+
+    .p12-guarantee-anim.is-revealed .stat-students,
+    .p12-guarantee-anim.is-revealed .stat-refund {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .p12-guarantee-anim.is-revealed .refund-bar-fill {
+      width: 0.70%;
+      min-width: 2px;
+    }
+
+    .p12-guarantee-anim.is-revealed .btn-cta {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .p12-guarantee-anim.is-revealed .cta-sub {
+      opacity: 1;
+    }
+
+    /* PREFERS-REDUCED-MOTION */
+    @media (prefers-reduced-motion: reduce) {
+
+      .p12-guarantee-anim .huge-number,
+      .p12-guarantee-anim .ring-mark,
+      .p12-guarantee-anim .guarantee-card h2,
+      .p12-guarantee-anim .guarantee-card p,
+      .p12-guarantee-anim .guarantee-divider,
+      .p12-guarantee-anim .stat-students,
+      .p12-guarantee-anim .stat-refund,
+      .p12-guarantee-anim .refund-bar-fill,
+      .p12-guarantee-anim .btn-cta,
+      .p12-guarantee-anim .cta-sub {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+
+      .p12-guarantee-anim .refund-bar-fill {
+        width: 0.70% !important;
+        min-width: 2px !important;
+      }
+
+      .guarantee-card .btn-cta::after {
+        display: none !important;
+        animation: none !important;
+      }
+    }
+
+    /* ═══
 
     /* ── Copy final ── */
     #closing {
@@ -1624,8 +2101,13 @@
     !function (f, b, e, v, n, t, s) {
       if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments) };
       if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
-      n.queue = []; t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t, s)
+      n.queue = [];
+      deferThirdParty(function () {
+        if (f.__fbScriptLoaded) return;
+        f.__fbScriptLoaded = true;
+        t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t, s);
+      }, 5000);
     }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
     fbq('init', '2115550092258715');
     fbq('init', '1566967544562221');
@@ -1649,9 +2131,9 @@
   ════════════════════════════════════ -->
   <section id="hero">
     <picture>
-      <source media="(max-width: 768px)" srcset="../img/hero/Capa-Mob_1_11zon.webp">
-      <source media="(min-width: 769px)" srcset="../img/hero/capadesktop-1.webp">
-      <img class="hero-bg" src="../img/hero/capadesktop-1.webp" alt="" width="1920" height="1080" fetchpriority="high"
+      <source media="(max-width: 768px)" srcset="img/hero/Capa-Mob_1_11zon.webp">
+      <source media="(min-width: 769px)" srcset="img/hero/capadesktop-1.webp">
+      <img class="hero-bg" src="img/hero/capadesktop-1.webp" alt="" width="1920" height="1080" fetchpriority="high"
         decoding="async">
     </picture>
     <div class="hero-overlay"></div>
@@ -1664,7 +2146,7 @@
 
         <!-- Mockup -->
         <div class="hero-mockup-wrapper">
-          <img src="../img/hero/Mockup3.webp" alt="Série Um Dia Com Marco Aurélio Mockup" width="900" height="900"
+          <img src="img/hero/Mockup3.webp" alt="Série Um Dia Com Marco Aurélio Mockup" width="900" height="900"
             fetchpriority="high" decoding="async">
         </div>
 
@@ -1744,7 +2226,7 @@
       <ul class="episodes-list">
         <li class="episode-item">
           <div class="ep-image-wrapper">
-            <img class="ep-thumb" src="../img/ep/ep1-1.webp" alt="Episódio 1 — Amanhecer" width="400" height="225"
+            <img class="ep-thumb" src="img/ep/ep1-1.webp" alt="Episódio 1 — Amanhecer" width="400" height="225"
               loading="lazy" decoding="async">
             <div class="ep-overlay-text">Ep1. Amanhecer</div>
           </div>
@@ -1757,7 +2239,7 @@
         </li>
         <li class="episode-item">
           <div class="ep-image-wrapper">
-            <img class="ep-thumb" src="../img/ep/ep3-1.webp" alt="Episódio 2 — Meio-dia" width="400" height="225"
+            <img class="ep-thumb" src="img/ep/ep3-1.webp" alt="Episódio 2 — Meio-dia" width="400" height="225"
               loading="lazy" decoding="async">
             <div class="ep-overlay-text">Ep2. Meio-dia</div>
           </div>
@@ -1768,7 +2250,7 @@
         </li>
         <li class="episode-item">
           <div class="ep-image-wrapper">
-            <img class="ep-thumb" src="../img/ep/ep4-1.webp" alt="Episódio 3 — Anoitecer" width="400" height="225"
+            <img class="ep-thumb" src="img/ep/ep4-1.webp" alt="Episódio 3 — Anoitecer" width="400" height="225"
               loading="lazy" decoding="async">
             <div class="ep-overlay-text">Ep3. Anoitecer</div>
           </div>
@@ -1796,53 +2278,112 @@
   ════════════════════════════════════ -->
   <section id="bonus">
     <div class="container">
-      <h2 class="bonus-title">SUA JORNADA COMPLETA INCLUI:</h2>
+      <h2 class="bonus-title">O que você vai receber:</h2>
+      <p class="bonus-subtitle">Uma jornada completa com aulas, exercícios práticos, inteligência artificial e uma
+        experiência ao vivo para levar a filosofia para o seu dia a dia.</p>
+
+      <!-- 1. Minissérie (Produto Principal em Destaque) -->
+      <div class="deliverables-featured">
+        <div class="deliverable-card card-minisserie">
+          <div class="card-media">
+            <img src="img/bonus/p14/1-minisserie-um-dia-com-marco-aurelio.webp"
+              alt="Minissérie Um Dia com Marco Aurélio" width="1000" height="750" loading="lazy" decoding="async">
+            <div class="card-overlay"></div>
+            <span class="card-tag">Minissérie gravada em vídeo</span>
+            <div class="card-media-bottom">
+              <div class="card-price-line">
+                <span class="price-val-featured">Acesso vitalício ♾️</span>
+              </div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p>Em 60 minutos, entenda o estoicismo do início ao fim, mesmo que você nunca tenha estudado filosofia.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Divisor entre o produto e os bônus -->
+      <div class="bonus-section-divider">
+        <div class="divider-line"></div>
+        <span class="divider-text">+ BÔNUS IMPERDÍVEIS</span>
+        <div class="divider-line"></div>
+      </div>
+
+      <!-- Grid dos 4 Bônus -->
       <div class="bonus-grid">
 
-        <div class="bonus-card">
-          <img src="../img/bonus/roteiro.webp" alt="Roteiro Estoico" width="400" height="225" loading="lazy"
-            decoding="async">
-          <div class="bonus-body">
-            <div class="bonus-name">Roteiro Estoico</div>
-            <div class="bonus-price">De <span class="strike">R$ 47,00</span></div>
-            <p>As transcrições completas dos 3 episódios com <strong>reflexões práticas</strong> e os melhores momentos
-              de cada aula — organizados para você <strong>reler, sublinhar e aplicar quando precisar.</strong></p>
+        <!-- 2. Bônus: Marquito -->
+        <div class="deliverable-card">
+          <div class="card-media">
+            <img src="img/bonus/p14/2-marquito.webp" alt="Marquito" width="1000" height="750" loading="lazy"
+              decoding="async">
+            <div class="card-overlay"></div>
+            <span class="card-tag">Assistente de IA</span>
+            <div class="card-media-bottom">
+              <h3 class="card-title">Marquito, assistente filosófico de IA</h3>
+              <div class="card-price-line">De <span class="strike">R$ 97,00</span> <strong class="incluso-tag">→
+                  Incluso</strong></div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p>Bateu a dúvida ou o dia difícil? Pergunte ao seu guia estoico, disponível 24h, e receba a resposta para o
+              seu caso.</p>
           </div>
         </div>
 
-        <div class="bonus-card">
-          <img src="../img/bonus/Estoico-em-campo.webp" alt="Estoico em Campo" width="400" height="225" loading="lazy"
-            decoding="async">
-          <div class="bonus-body">
-            <div class="bonus-name">Estoico em Campo</div>
-            <div class="bonus-price">De <span class="strike">R$ 67,00</span></div>
-            <p>Uma aula exclusiva sobre as <strong>4 situações que mais desequilibram a sua mente</strong> — e o que
-              Marco Aurélio faria em cada uma delas: Conflito no trabalho. Relacionamento em crise. Ansiedade antes de
-              uma decisão. Frustração com o que não depende de você.</p>
+        <!-- 3. Bônus: Minicurso Filosofia Essencial -->
+        <div class="deliverable-card">
+          <div class="card-media">
+            <img src="img/bonus/p14/3-minicurso-filosofia-essencial.webp" alt="Minicurso Filosofia Essencial"
+              width="1000" height="750" loading="lazy" decoding="async">
+            <div class="card-overlay"></div>
+            <span class="card-tag">Videoaulas gravadas</span>
+            <div class="card-media-bottom">
+              <h3 class="card-title">Minicurso Filosofia Essencial</h3>
+              <div class="card-price-line">De <span class="strike">R$ 97,00</span> <strong class="incluso-tag">→
+                  Incluso</strong></div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p>O mapa da filosofia em 7 aulas curtas, da Grécia Antiga aos dias de hoje, para você nunca mais se perder.
+            </p>
           </div>
         </div>
 
-        <div class="bonus-card">
-          <img src="../img/bonus/sementes.webp" alt="Sementes Matinais" width="400" height="225" loading="lazy"
-            decoding="async">
-          <div class="bonus-body">
-            <div class="bonus-name">Sementes Matinais</div>
-            <div class="bonus-price">De <span class="strike">R$ 19,00/mês</span></div>
-            <p>Todo dia de manhã, <strong>você recebe um áudio direto do Rafa no seu WhatsApp.</strong> Não é
-              notificação de grupo. Não é conteúdo genérico. <strong>É um pensamento estoico aplicado ao seu dia — antes
-                de qualquer coisa te distrair.</strong> <em>12 meses de acesso inclusos.</em></p>
+        <!-- 4. Bônus: Caderno Memento Vivere -->
+        <div class="deliverable-card">
+          <div class="card-media">
+            <img src="img/bonus/p14/4-caderno-memento-vivere.webp" alt="Caderno Memento Vivere" width="1000"
+              height="750" loading="lazy" decoding="async">
+            <div class="card-overlay"></div>
+            <span class="card-tag">Caderno em PDF</span>
+            <div class="card-media-bottom">
+              <h3 class="card-title">Caderno Memento Vivere</h3>
+              <div class="card-price-line">De <span class="strike">R$ 47,00</span> <strong class="incluso-tag">→
+                  Incluso</strong></div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p>Exercícios estoicos para sair da teoria e praticar no dia a dia. Imprima ou preencha no tablet.</p>
           </div>
         </div>
 
-        <div class="bonus-card">
-          <img src="../img/bonus/Noites.webp" alt="Noites de Pórtico" width="400" height="225" loading="lazy"
-            decoding="async">
-          <div class="bonus-body">
-            <div class="bonus-name">Noites de Pórtico</div>
-            <div class="bonus-price">De <span class="strike">R$ 67,00 por aula</span></div>
-            <p>Masterclasses <strong>ao vivo e exclusivas</strong> para alunos sobre filosofia e estoicismo. <strong>Sem
-                data fixa. Sem quantidade mínima.</strong> Se tornou aluno, pode participar. <em>Você entra para a série
-                e fica para muito mais do que imagina.</em></p>
+        <!-- 5. Bônus: Aula ao vivo -->
+        <div class="deliverable-card">
+          <div class="card-media">
+            <img src="img/bonus/p14/5-aula-ao-vivo-3-segredos.webp"
+              alt="Aula ao vivo Os 3 Segredos para Aprender Filosofia de Verdade" width="1000" height="750"
+              loading="lazy" decoding="async">
+            <div class="card-overlay"></div>
+            <span class="card-tag">Aula ao vivo · sem replay</span>
+            <div class="card-media-bottom">
+              <h3 class="card-title">Os 3 Segredos para Aprender Filosofia de Verdade</h3>
+              <div class="card-price-line">Ingresso de <span class="strike">R$ 67,00</span> <strong
+                  class="incluso-tag">→ Incluso</strong></div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p>O atalho que te poupa anos de estudo, explicado em um encontro exclusivo com Rafa Barbosa.</p>
           </div>
         </div>
 
@@ -1857,31 +2398,31 @@
     <div class="container">
       <h2 class="bonus-title">Depoimentos retirados da plataforma da série</h2>
       <div class="testimonials-grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;">
-        <img src="../img/testimonials/Hotmart/Captura de tela 2026-06-05 200432.png" alt="Depoimento Hotmart"
+        <img src="img/testimonials/Hotmart/Captura de tela 2026-06-05 200432.webp" alt="Depoimento Hotmart"
           width="400" height="300" loading="lazy" decoding="async" fetchpriority="low"
           style="width:100%;border-radius:10px;border:1px solid rgba(199,158,59,0.2);">
-        <img src="../img/testimonials/Hotmart/Captura de tela 2026-06-05 200443.png" alt="Depoimento Hotmart"
+        <img src="img/testimonials/Hotmart/Captura de tela 2026-06-05 200443.webp" alt="Depoimento Hotmart"
           width="400" height="300" loading="lazy" decoding="async" fetchpriority="low"
           style="width:100%;border-radius:10px;border:1px solid rgba(199,158,59,0.2);">
-        <img src="../img/testimonials/Hotmart/Captura de tela 2026-06-05 200504.png" alt="Depoimento Hotmart"
+        <img src="img/testimonials/Hotmart/Captura de tela 2026-06-05 200504.webp" alt="Depoimento Hotmart"
           width="400" height="300" loading="lazy" decoding="async" fetchpriority="low"
           style="width:100%;border-radius:10px;border:1px solid rgba(199,158,59,0.2);">
-        <img src="../img/testimonials/Hotmart/Captura de tela 2026-06-05 200531.png" alt="Depoimento Hotmart"
+        <img src="img/testimonials/Hotmart/Captura de tela 2026-06-05 200531.webp" alt="Depoimento Hotmart"
           width="400" height="300" loading="lazy" decoding="async" fetchpriority="low"
           style="width:100%;border-radius:10px;border:1px solid rgba(199,158,59,0.2);">
-        <img src="../img/testimonials/Hotmart/Captura de tela 2026-06-05 200918.png" alt="Depoimento Hotmart"
+        <img src="img/testimonials/Hotmart/Captura de tela 2026-06-05 200918.webp" alt="Depoimento Hotmart"
           width="400" height="300" loading="lazy" decoding="async" fetchpriority="low"
           style="width:100%;border-radius:10px;border:1px solid rgba(199,158,59,0.2);">
-        <img src="../img/testimonials/Hotmart/Captura de tela 2026-06-05 200933.png" alt="Depoimento Hotmart"
+        <img src="img/testimonials/Hotmart/Captura de tela 2026-06-05 200933.webp" alt="Depoimento Hotmart"
           width="400" height="300" loading="lazy" decoding="async" fetchpriority="low"
           style="width:100%;border-radius:10px;border:1px solid rgba(199,158,59,0.2);">
-        <img src="../img/testimonials/Hotmart/Captura de tela 2026-06-05 201007.png" alt="Depoimento Hotmart"
+        <img src="img/testimonials/Hotmart/Captura de tela 2026-06-05 201007.webp" alt="Depoimento Hotmart"
           width="400" height="300" loading="lazy" decoding="async" fetchpriority="low"
           style="width:100%;border-radius:10px;border:1px solid rgba(199,158,59,0.2);">
-        <img src="../img/testimonials/Hotmart/Captura de tela 2026-06-05 201027.png" alt="Depoimento Hotmart"
+        <img src="img/testimonials/Hotmart/Captura de tela 2026-06-05 201027.webp" alt="Depoimento Hotmart"
           width="400" height="300" loading="lazy" decoding="async" fetchpriority="low"
           style="width:100%;border-radius:10px;border:1px solid rgba(199,158,59,0.2);">
-        <img src="../img/testimonials/Hotmart/Captura de tela 2026-06-05 201047.png" alt="Depoimento Hotmart"
+        <img src="img/testimonials/Hotmart/Captura de tela 2026-06-05 201047.webp" alt="Depoimento Hotmart"
           width="400" height="300" loading="lazy" decoding="async" fetchpriority="low"
           style="width:100%;border-radius:10px;border:1px solid rgba(199,158,59,0.2);">
       </div>
@@ -1898,13 +2439,13 @@
       <div class="pricing-grid">
         <!-- Mockup à esquerda -->
         <div class="pricing-mockup">
-          <img class="deco-img" src="../img/ref/mckp6.webp" alt="Série Um Dia Com Marco Aurélio Mockup" width="1024"
-            height="898" loading="lazy" decoding="async">
+          <img class="deco-img" src="img/hero/Mockup_p14.webp" alt="Série Um Dia Com Marco Aurélio Mockup"
+            width="1448" height="1086" loading="lazy" decoding="async">
         </div>
 
         <!-- Checklist à direita -->
         <div class="checklist-card">
-          <h2 class="pricing-title">Veja tudo que você vai receber:</h2>
+          <h2 class="pricing-title">Veja tudo junto:</h2>
           <ul class="includes-list">
             <li>
               <span class="item-name">🏆 <span><strong>3 episódios cinematográficos</strong> <em
@@ -1917,23 +2458,23 @@
               <span class="item-price">R$ INESTIMÁVEL</span>
             </li>
             <li>
-              <span class="item-name">✔️ <span><strong>Bônus 1 —</strong> O Roteiro Estoico</span></span>
+              <span class="item-name">🤖 <span><strong>Bônus 1 —</strong> Marquito (Assistente de IA)</span></span>
+              <span class="item-price">R$ 97,00</span>
+            </li>
+            <li>
+              <span class="item-name">🏛️ <span><strong>Bônus 2 —</strong> Minicurso Filosofia Essencial</span></span>
+              <span class="item-price">R$ 97,00</span>
+            </li>
+            <li>
+              <span class="item-name">📖 <span><strong>Bônus 3 —</strong> Caderno Memento Vivere</span></span>
               <span class="item-price">R$ 47,00</span>
             </li>
             <li>
-              <span class="item-name">✔️ <span><strong>Bônus 2 —</strong> O Estoico em Campo</span></span>
-              <span class="item-price">R$ 67,00</span>
-            </li>
-            <li>
-              <span class="item-name">✔️ <span><strong>Bônus 3 —</strong> Sementes Matinais (12 meses)</span></span>
-              <span class="item-price">R$ 19,00</span>
-            </li>
-            <li>
-              <span class="item-name">✔️ <span><strong>Bônus 4 —</strong> Noites de Pórtico</span></span>
+              <span class="item-name">🔴 <span><strong>Bônus 4 —</strong> Aula ao Vivo: Os 3 Segredos</span></span>
               <span class="item-price">R$ 67,00</span>
             </li>
           </ul>
-          <p class="total-value">Valor total: <span class="old-total">R$ 297,00</span></p>
+          <p class="total-value">Valor total: <span class="old-total">R$ 405,00</span></p>
         </div>
       </div>
 
@@ -1953,20 +2494,21 @@
           <!-- End Timer Block -->
 
           <p class="callout">Hoje você garante tudo isso por apenas:</p>
-          <p class="original">de <span class="strike-price">R$ 297,90</span> por:</p>
+          <p class="original">de <span class="strike-price">R$ 405,00</span> por:</p>
           <div class="price">R$29,90</div>
-          <a href="https://pay.hotmart.com/X102644864Q?off=kqk7l8cd" class="btn-cta"
+          <a href="https://pay.hotmart.com/X102644864Q?off=kqk7l8cd&src=p14" class="btn-cta"
             style="width:100%;display:block;">
             Quero dominar o estoicismo
           </a>
-          <a href="https://pay.hotmart.com/X102644864Q?off=kqk7l8cd" class="cta-sub">Acesso
+          <a href="https://pay.hotmart.com/X102644864Q?off=kqk7l8cd&src=p14" class="cta-sub">Acesso
             VITALÍCIO · 7 dias de garantia</a>
 
           <!-- Selos de segurança -->
-          <img class="pricing-seals" src="../img/ref/tqbbyxdw.png" alt="Compra Segura Hotmart" width="300" height="75"
+          <img class="pricing-seals" src="img/ref/tqbbyxdw.webp" alt="Compra Segura Hotmart" width="300" height="75"
             loading="lazy" decoding="async">
         </div>
       </div>
+    </div>
   </section>
 
   <div class="section-divider"></div>
@@ -1982,13 +2524,13 @@
         <strong><em>(e você está a um clique disso)</em></strong>
       </p>
       <div class="testimonials-grid">
-        <img src="../img/testimonials/8.2.webp" alt="Depoimento" width="300" height="400" loading="lazy"
+        <img src="img/testimonials/8.2.webp" alt="Depoimento" width="300" height="400" loading="lazy"
           decoding="async">
-        <img src="../img/testimonials/5.webp" alt="Depoimento" width="300" height="400" loading="lazy" decoding="async">
-        <img src="../img/testimonials/6.webp" alt="Depoimento" width="300" height="400" loading="lazy" decoding="async">
-        <img src="../img/testimonials/9.2.webp" alt="Depoimento" width="300" height="400" loading="lazy"
+        <img src="img/testimonials/5.webp" alt="Depoimento" width="300" height="400" loading="lazy" decoding="async">
+        <img src="img/testimonials/6.webp" alt="Depoimento" width="300" height="400" loading="lazy" decoding="async">
+        <img src="img/testimonials/9.2.webp" alt="Depoimento" width="300" height="400" loading="lazy"
           decoding="async">
-        <img src="../img/testimonials/7.webp" alt="Depoimento" width="300" height="400" loading="lazy" decoding="async">
+        <img src="img/testimonials/7.webp" alt="Depoimento" width="300" height="400" loading="lazy" decoding="async">
       </div>
     </div>
   </section>
@@ -2000,7 +2542,7 @@
   ════════════════════════════════════ -->
   <section id="for-who">
     <div class="container">
-      <img class="for-who-img" src="../img/ref/mckp8.webp" alt="" width="1024" height="1024" loading="lazy"
+      <img class="for-who-img" src="img/ref/mckp8.webp" alt="" width="1024" height="1024" loading="lazy"
         decoding="async">
       <div class="for-who-grid">
         <div class="for-who-col yes">
@@ -2031,9 +2573,9 @@
   ════════════════════════════════════ -->
   <section id="about">
     <div class="about-photos-container">
-      <img class="about-banner" src="../img/author/Quem-sou_v2-1.webp" alt="" width="1200" height="400" loading="lazy"
+      <img class="about-banner" src="img/author/Quem-sou_v2-1.webp" alt="" width="1200" height="400" loading="lazy"
         decoding="async">
-      <img class="about-portrait" src="../img/author/Capa-Rafa1-1.webp" alt="Rafa Barbosa" width="480" height="480"
+      <img class="about-portrait" src="img/author/Capa-Rafa1-1.webp" alt="Rafa Barbosa" width="480" height="480"
         loading="lazy" decoding="async">
     </div>
     <div class="container">
@@ -2052,21 +2594,53 @@
     </div>
   </section>
 
-  <div class="section-divider"></div>
+  <div class="guarantee-seam-line" id="guaranteeSeamLine" aria-hidden="true">
+    <div class="seam-line-draw"></div>
+  </div>
 
   <!-- ═══════════════════════════════════
-       SEÇÃO: GARANTIA + CTA 2
+       SEÇÃO: GARANTIA + CTA 2 (DOBRA 10 P12)
   ════════════════════════════════════ -->
   <section id="guarantee">
     <div class="container">
       <div class="guarantee-card">
-        <span class="huge-number">7</span>
+        <div class="guarantee-badge">
+          <svg class="guarantee-ring" viewBox="0 0 180 180" aria-hidden="true" focusable="false">
+            <circle class="ring-track" cx="90" cy="90" r="70" fill="none" />
+            <circle class="ring-mark mark-1" cx="90.0" cy="20.0" r="4.5" />
+            <circle class="ring-mark mark-2" cx="144.73" cy="46.36" r="4.5" />
+            <circle class="ring-mark mark-3" cx="158.24" cy="105.57" r="4.5" />
+            <circle class="ring-mark mark-4" cx="120.37" cy="153.07" r="4.5" />
+            <circle class="ring-mark mark-5" cx="59.63" cy="153.07" r="4.5" />
+            <circle class="ring-mark mark-6" cx="21.76" cy="105.57" r="4.5" />
+            <circle class="ring-mark mark-7" cx="35.27" cy="46.36" r="4.5" />
+          </svg>
+          <span class="huge-number">7</span>
+        </div>
+
         <h2>DIAS DE GARANTIA</h2>
         <p>Você tem 7 dias para pedir seu dinheiro de volta.<br>Sem perguntas. Sem complicação.</p>
-        <a href="https://pay.hotmart.com/X102644864Q?off=kqk7l8cd" class="btn-cta">
+
+        <!-- Linha fina separadora antes dos números -->
+        <hr class="guarantee-divider" aria-hidden="true">
+
+        <!-- ATUALIZAR: dados conferidos em 27/10/2026. Alunos somam Hotmart e outras plataformas; o reembolso é só da Hotmart. -->
+        <div class="guarantee-stats">
+          <div class="stat-item stat-students">
+            <div class="stat-line">
+              <span class="stat-num">Mais de 3 mil</span>
+              <span class="stat-label">alunos</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Linha fina separadora depois dos números -->
+        <hr class="guarantee-divider" aria-hidden="true">
+
+        <a href="https://pay.hotmart.com/X102644864Q?off=kqk7l8cd&src=p14" class="btn-cta" data-cta="guarantee">
           Quero aproveitar a garantia!
         </a>
-        <a href="https://pay.hotmart.com/X102644864Q?off=kqk7l8cd" class="cta-sub">
+        <a href="https://pay.hotmart.com/X102644864Q?off=kqk7l8cd&src=p14" class="cta-sub" data-cta="guarantee-sub">
           Acesso IMEDIATO e VITALÍCIO
         </a>
       </div>
@@ -2110,9 +2684,7 @@
         <details>
           <summary>O que exatamente vou receber?</summary>
           <div class="faq-answer"><strong>3 episódios cinematográficos</strong> (20min cada) sobre as 3 Disciplinas
-            Estoicas de Marco Aurélio.
-
-            Mais especificamente:
+            Estoicas de Marco Aurélio:
 
             🎬 <strong>Ep1. Amanhecer</strong> – Disciplina do Pensamento
             Como sair do automático, recuperar a presença e começar o dia sem ser dominado pela ansiedade.
@@ -2121,7 +2693,24 @@
             A arte de agir com propósito, tomar decisões difíceis e fazer o certo com consistência.
 
             🎬 <strong>Ep3. Anoitecer</strong> – Disciplina do Desejo
-            Como soltar o controle, aceitar o que não depende de você e acordar com esperança.</div>
+            Como soltar o controle, aceitar o que não depende de você e acordar com esperança.
+
+            <strong>Além das aulas, você também leva 4 bônus exclusivos:</strong>
+
+            🤖 <strong>Bônus 1: Marquito</strong>
+            Um assistente de IA baseado no conteúdo da série para te orientar sobre o que Marco Aurélio faria em
+            situações reais da sua rotina (disponível 24h).
+
+            🏛️ <strong>Bônus 2: Minicurso Filosofia Essencial</strong>
+            O mapa da filosofia em 7 aulas curtas, da Grécia Antiga aos dias de hoje, para você nunca mais se perder.
+
+            📖 <strong>Bônus 3: Caderno Memento Vivere</strong>
+            Caderno prático de exercícios para responder por escrito e levar o estoicismo da teoria para o seu dia a
+            dia.
+
+            🔴 <strong>Bônus 4: Aula ao Vivo: Os 3 Segredos para Aprender Filosofia de Verdade</strong>
+            O atalho que te poupa anos de estudo, explicado em um encontro exclusivo com Rafa Barbosa.
+          </div>
         </details>
 
         <details>
@@ -2216,7 +2805,7 @@
       </div>
 
       <div class="btn-cta-wrap" style="margin-top:48px;">
-        <a href="https://pay.hotmart.com/X102644864Q?off=kqk7l8cd" class="btn-cta">
+        <a href="https://pay.hotmart.com/X102644864Q?off=kqk7l8cd&src=p14" class="btn-cta">
           Quero acesso imediato e vitalício
         </a>
       </div>
@@ -2472,6 +3061,65 @@
     }, { once: true });
 
   </script>
+  <!-- Script Garantia P12 -->
+  <script>
+    (function () {
+      'use strict';
+      var section = document.getElementById('guarantee');
+      if (!section) return;
+
+      var card = section.querySelector('.guarantee-card');
+      var seamLine = document.getElementById('guaranteeSeamLine');
+      if (seamLine && 'IntersectionObserver' in window && !prefersReduced) {
+        var seamObs = new IntersectionObserver(function (entries, observer) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              seamLine.classList.add('is-drawn');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.2 });
+        seamObs.observe(seamLine);
+      } else if (seamLine) {
+        seamLine.classList.add('is-drawn');
+      }
+      var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // Se preferir movimento reduzido, mantém tudo estático no estado final
+      if (prefersReduced) return;
+
+      // Ativa animação apenas com JavaScript ativo
+      section.classList.add('p12-guarantee-anim');
+
+      var revealed = false;
+
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            if (!revealed) {
+              revealed = true;
+              section.classList.add('is-revealed');
+
+              // Ativa o shimmer do botão após sua entrada (~2.0s)
+              setTimeout(function () {
+                if (card) card.classList.add('btn-shimmer-active');
+              }, 2000);
+            } else if (card) {
+              card.classList.add('btn-shimmer-active');
+            }
+          } else if (card) {
+            // Pausa shimmer fora da tela para poupar bateria e recursos
+            card.classList.remove('btn-shimmer-active');
+          }
+        });
+      }, {
+        threshold: 0.15
+      });
+
+      observer.observe(section);
+    })();
+  </script>
+
   <!-- UTM e SCK Tracker -->
   <script>
     (function () {
