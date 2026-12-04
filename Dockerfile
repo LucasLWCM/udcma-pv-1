@@ -16,6 +16,7 @@ COPY p12/ /usr/share/nginx/html/p12/
 COPY p13/ /usr/share/nginx/html/p13/
 COPY p14/ /usr/share/nginx/html/p14/
 COPY p15/ /usr/share/nginx/html/p15/
+COPY p16/ /usr/share/nginx/html/p16/
 COPY pe00/ /usr/share/nginx/html/pe00/
 COPY principal/ /usr/share/nginx/html/principal/
 COPY obrigado/ /usr/share/nginx/html/obrigado/
